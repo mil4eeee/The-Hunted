@@ -4,7 +4,7 @@ A first-person psychological survival horror game set in an abandoned hospital. 
 
 ![The Hunted title screen](Docs/Screenshots/The-Hunted-Menu.png)
 
-[Project documentation in Macedonian (PDF)](Docs/The-Hunted-MK.pdf) · [Hospital scene](Assets/Scenes/Hospital.unity) · [Gameplay screenshots](Docs/Screenshots)
+[Project documentation in Macedonian (PDF)](Docs/The%20Hunted.pdf) · [Hospital scene](Assets/Scenes/Hospital.unity) · [Gameplay screenshots](Docs/Screenshots)
 
 ## Project overview
 
@@ -61,4 +61,4 @@ In the full game, open the Hospital scene and select **Start Game**. Find the ma
 
 ## Play Mode observations
 
-In a controlled chase, the player ran at 6.5 m/s against The Patient at 5 m/s. After exhaustion the player slowed to 3.5 m/s and the enemy closed the gap. In a separate test, a sprint from rest lasted 7.45 seconds. Full recovery took 12 seconds including a two-second delay. The [report](Docs/The-Hunted-MK.pdf) describes the test setup and limitations.
+In a controlled chase, the player ran at 6.5 m/s against The Patient at 5 m/s. After exhaustion the player slowed to 3.5 m/s and the enemy closed the gap. In a separate test, a sprint from rest lasted 7.45 seconds. Full recovery took 12 seconds including a two-second delay. The [report](Docs/The%20Hunted.pdf) describes the test setup and limitations.
