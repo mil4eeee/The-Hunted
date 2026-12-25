@@ -19,6 +19,10 @@ A first-person psychological survival horror game set in an abandoned hospital. 
 
 **This public repository is for source review.** It includes the gameplay scripts, editor tools, scene layout, selected Unity settings and documentation. The full project uses third-party hospital models, a Tripo character and Mixamo animations. The original models, textures, animations, prefabs, baked navigation data and audio files are excluded. Opening the scene without those dependencies will show missing references. This checkout cannot be played as a standalone game.
 
+## Source code
+
+[All scripts](Assets/Scripts) · [The Patient](Assets/Scripts/AI/ThePatient) · [Player](Assets/Scripts/Player) · [Editor tools](Assets/Scripts/Editor)
+
 ## How The Patient makes decisions
 
 The Patient patrols the hospital until it sees the player or hears a disturbance. A visible player takes priority over an ordinary noise. When the player slips around a corner, the enemy searches the last position it saw. A thrown bottle can draw it toward the impact point.
@@ -27,13 +31,13 @@ The hearing model works with position and range events even when audio playback 
 
 | Main scripts | Responsibility |
 | --- | --- |
-| [PatientBrain](Assets/TheHunted/Enemies/ThePatient/Scripts/PatientBrain.cs) | State transitions, vision, pursuit and navigation |
-| [PatientHearing](Assets/TheHunted/Noise/Scripts/PatientHearing.cs) and [NoiseBus](Assets/TheHunted/Noise/Scripts/NoiseBus.cs) | Sound events, obstruction and investigation targets |
+| [PatientBrain](Assets/Scripts/AI/ThePatient/PatientBrain.cs) | State transitions, vision, pursuit and navigation |
+| [PatientHearing](Assets/Scripts/AI/ThePatient/PatientHearing.cs) and [NoiseBus](Assets/Scripts/Audio/NoiseBus.cs) | Sound events, obstruction and investigation targets |
 | [HospitalWalker](Assets/Scripts/Player/HospitalWalker.cs) and [StaminaFeedback](Assets/Scripts/Player/StaminaFeedback.cs) | First-person movement, exhaustion and camera feedback |
-| [DistractionHands](Assets/TheHunted/Noise/Scripts/DistractionHands.cs) and [NoiseProp](Assets/TheHunted/Noise/Scripts/NoiseProp.cs) | Interaction, throwing and impacts |
-| [PowerManager](Assets/TheHunted/Scripts/PowerManager.cs) and [EscapeTarget](Assets/TheHunted/Scripts/EscapeTarget.cs) | Key items, electrical puzzle and escape conditions |
-| [WardDoor](Assets/TheHunted/Scripts/WardDoor.cs) and [WardLighting](Assets/TheHunted/Scripts/WardLighting.cs) | Doors, locks and emergency lighting |
-| [HospitalMenu](Assets/TheHunted/Enemies/ThePatient/Scripts/HospitalMenu.cs) and [PatientEnding](Assets/TheHunted/Enemies/ThePatient/Scripts/PatientEnding.cs) | Start menu, capture, victory and restart |
+| [DistractionHands](Assets/Scripts/Interaction/DistractionHands.cs) and [NoiseProp](Assets/Scripts/Interaction/NoiseProp.cs) | Interaction, throwing and impacts |
+| [PowerManager](Assets/Scripts/Managers/PowerManager.cs) and [EscapeTarget](Assets/Scripts/Interaction/EscapeTarget.cs) | Key items, electrical puzzle and escape conditions |
+| [WardDoor](Assets/Scripts/Interaction/WardDoor.cs) and [WardLighting](Assets/Scripts/Managers/WardLighting.cs) | Doors, locks and emergency lighting |
+| [HospitalMenu](Assets/Scripts/UI/HospitalMenu.cs) and [PatientEnding](Assets/Scripts/AI/ThePatient/PatientEnding.cs) | Start menu, capture, victory and restart |
 
 ## Gameplay
 
