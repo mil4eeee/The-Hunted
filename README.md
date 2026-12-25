@@ -21,7 +21,7 @@ A first-person psychological survival horror game set in an abandoned hospital. 
 
 ## Source code
 
-[All scripts](Assets/Scripts) · [The Patient](Assets/Scripts/AI/ThePatient) · [Player](Assets/Scripts/Player) · [Editor tools](Assets/Scripts/Editor)
+[All scripts](Assets/Scripts) · [The Patient](Assets/Scripts/EnemyAI/ThePatient) · [Player](Assets/Scripts/Player) · [Editor tools](Assets/Scripts/Editor)
 
 ## How The Patient makes decisions
 
@@ -31,13 +31,13 @@ The hearing model works with position and range events even when audio playback 
 
 | Main scripts | Responsibility |
 | --- | --- |
-| [PatientBrain](Assets/Scripts/AI/ThePatient/PatientBrain.cs) | State transitions, vision, pursuit and navigation |
-| [PatientHearing](Assets/Scripts/AI/ThePatient/PatientHearing.cs) and [NoiseBus](Assets/Scripts/Audio/NoiseBus.cs) | Sound events, obstruction and investigation targets |
+| [PatientBrain](Assets/Scripts/EnemyAI/ThePatient/PatientBrain.cs) | State transitions, vision, pursuit and navigation |
+| [PatientHearing](Assets/Scripts/EnemyAI/ThePatient/PatientHearing.cs) and [NoiseBus](Assets/Scripts/Audio/NoiseBus.cs) | Sound events, obstruction and investigation targets |
 | [HospitalWalker](Assets/Scripts/Player/HospitalWalker.cs) and [StaminaFeedback](Assets/Scripts/Player/StaminaFeedback.cs) | First-person movement, exhaustion and camera feedback |
 | [DistractionHands](Assets/Scripts/Interaction/DistractionHands.cs) and [NoiseProp](Assets/Scripts/Interaction/NoiseProp.cs) | Interaction, throwing and impacts |
 | [PowerManager](Assets/Scripts/Managers/PowerManager.cs) and [EscapeTarget](Assets/Scripts/Interaction/EscapeTarget.cs) | Key items, electrical puzzle and escape conditions |
 | [WardDoor](Assets/Scripts/Interaction/WardDoor.cs) and [WardLighting](Assets/Scripts/Managers/WardLighting.cs) | Doors, locks and emergency lighting |
-| [HospitalMenu](Assets/Scripts/UI/HospitalMenu.cs) and [PatientEnding](Assets/Scripts/AI/ThePatient/PatientEnding.cs) | Start menu, capture, victory and restart |
+| [HospitalMenu](Assets/Scripts/UI/HospitalMenu.cs) and [PatientEnding](Assets/Scripts/EnemyAI/ThePatient/PatientEnding.cs) | Start menu, capture, victory and restart |
 
 ## Gameplay
 
